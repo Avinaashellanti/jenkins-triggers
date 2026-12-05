@@ -1,7 +1,9 @@
+
 name: Build Job
-on: 
+
+on:
   push:
-    branches: 
+    branches:
       - main
 
 jobs:
@@ -13,7 +15,6 @@ jobs:
 
       - name: Maven Build
         run: mvn install
-
 
   Testing:
     runs-on: ubuntu-latest
